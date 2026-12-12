@@ -1,0 +1,2989 @@
+{
+  "pagination": {
+    "limit": 100,
+    "offset": 0,
+    "count": 52,
+    "total": 52
+  },
+  "data": [
+    {
+      "flight_date": "2026-12-12",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Jorge Chavez International",
+        "timezone": "America/Lima",
+        "iata": "LIM",
+        "icao": "SPJC",
+        "terminal": null,
+        "gate": "C2",
+        "delay": 23,
+        "scheduled": "2026-12-12T00:30:00+00:00",
+        "estimated": "2026-12-12T00:30:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-12-12T00:53:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-12-12T06:15:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "LATAM Airlines",
+        "iata": "LA",
+        "icao": "LAN"
+      },
+      "flight": {
+        "number": "1321",
+        "iata": "LA1321",
+        "icao": "LAN1321",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "E80209"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-12-12",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Jorge Chavez International",
+        "timezone": "America/Lima",
+        "iata": "LIM",
+        "icao": "SPJC",
+        "terminal": null,
+        "gate": "C2",
+        "delay": 23,
+        "scheduled": "2026-12-12T00:30:00+00:00",
+        "estimated": "2026-12-12T00:30:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-12-12T00:53:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-12-12T06:15:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Iberia",
+        "iata": "IB",
+        "icao": "IBE"
+      },
+      "flight": {
+        "number": "6791",
+        "iata": "IB6791",
+        "icao": "IBE6791",
+        "codeshared": {
+          "airline_name": "latam airlines",
+          "airline_iata": "la",
+          "airline_icao": "lan",
+          "flight_number": "1321",
+          "flight_iata": "la1321",
+          "flight_icao": "lan1321"
+        }
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "E80209"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-12-12",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Jorge Chavez International",
+        "timezone": "America/Lima",
+        "iata": "LIM",
+        "icao": "SPJC",
+        "terminal": null,
+        "gate": "C2",
+        "delay": 23,
+        "scheduled": "2026-12-12T00:30:00+00:00",
+        "estimated": "2026-12-12T00:30:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-12-12T00:53:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-12-12T06:15:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Aeromexico",
+        "iata": "AM",
+        "icao": "AMX"
+      },
+      "flight": {
+        "number": "8924",
+        "iata": "AM8924",
+        "icao": "AMX8924",
+        "codeshared": {
+          "airline_name": "latam airlines",
+          "airline_iata": "la",
+          "airline_icao": "lan",
+          "flight_number": "1321",
+          "flight_iata": "la1321",
+          "flight_icao": "lan1321"
+        }
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "E80209"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Jorge Chavez International",
+        "timezone": "America/Lima",
+        "iata": "LIM",
+        "icao": "SPJC",
+        "terminal": null,
+        "gate": "C3",
+        "delay": 23,
+        "scheduled": "2026-12-11T21:15:00+00:00",
+        "estimated": "2026-12-11T21:15:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-12-11T21:38:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-12-12T03:00:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Aeromexico",
+        "iata": "AM",
+        "icao": "AMX"
+      },
+      "flight": {
+        "number": "8923",
+        "iata": "AM8923",
+        "icao": "AMX8923",
+        "codeshared": {
+          "airline_name": "latam airlines",
+          "airline_iata": "la",
+          "airline_icao": "lan",
+          "flight_number": "2942",
+          "flight_iata": "la2942",
+          "flight_icao": "lan2942"
+        }
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "E8020B"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Aeroporto Internacional Guarulhos",
+        "timezone": "America/Sao_Paulo",
+        "iata": "GRU",
+        "icao": "SBGR",
+        "terminal": "3",
+        "gate": null,
+        "delay": 22,
+        "scheduled": "2026-12-11T23:15:00+00:00",
+        "estimated": "2026-12-11T23:15:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-12-11T23:37:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-12-12T01:25:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Lufthansa",
+        "iata": "LH",
+        "icao": "DLH"
+      },
+      "flight": {
+        "number": "4738",
+        "iata": "LH4738",
+        "icao": "DLH4738",
+        "codeshared": {
+          "airline_name": "latam airlines",
+          "airline_iata": "la",
+          "airline_icao": "lan",
+          "flight_number": "1302",
+          "flight_iata": "la1302",
+          "flight_icao": "lan1302"
+        }
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "E47FFE"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "El Nuevo Dorado International",
+        "timezone": "America/Bogota",
+        "iata": "BOG",
+        "icao": "SKBO",
+        "terminal": "1",
+        "gate": "A11",
+        "delay": 0,
+        "scheduled": "2026-12-11T22:35:00+00:00",
+        "estimated": "2026-12-11T22:35:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-12-11T22:35:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-12-12T05:55:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "avianca",
+        "iata": "AV",
+        "icao": "AVA"
+      },
+      "flight": {
+        "number": "213",
+        "iata": "AV213",
+        "icao": "AVA213",
+        "codeshared": null
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "El Nuevo Dorado International",
+        "timezone": "America/Bogota",
+        "iata": "BOG",
+        "icao": "SKBO",
+        "terminal": null,
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-12-11T22:25:00+00:00",
+        "estimated": "2026-12-11T22:25:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-12-12T05:10:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Alrosa",
+        "iata": "6R",
+        "icao": "DRU"
+      },
+      "flight": {
+        "number": "213",
+        "iata": "6R213",
+        "icao": "DRU213",
+        "codeshared": null
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "active",
+      "departure": {
+        "airport": "Tocumen International",
+        "timezone": "America/Panama",
+        "iata": "PTY",
+        "icao": "MPTO",
+        "terminal": "2",
+        "gate": "208",
+        "delay": 0,
+        "scheduled": "2026-12-11T21:20:00+00:00",
+        "estimated": "2026-12-11T21:20:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-12-11T21:20:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": "4",
+        "baggage": null,
+        "scheduled": "2026-12-12T05:29:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Copa Airlines",
+        "iata": "CM",
+        "icao": "CMP"
+      },
+      "flight": {
+        "number": "291",
+        "iata": "CM291",
+        "icao": "CMP291",
+        "codeshared": null
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "active",
+      "departure": {
+        "airport": "Tocumen International",
+        "timezone": "America/Panama",
+        "iata": "PTY",
+        "icao": "MPTO",
+        "terminal": "2",
+        "gate": "208",
+        "delay": 0,
+        "scheduled": "2026-12-11T21:20:00+00:00",
+        "estimated": "2026-12-11T21:20:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-12-11T21:20:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": "4",
+        "baggage": null,
+        "scheduled": "2026-12-12T05:29:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "United Airlines",
+        "iata": "UA",
+        "icao": "UAL"
+      },
+      "flight": {
+        "number": "7086",
+        "iata": "UA7086",
+        "icao": "UAL7086",
+        "codeshared": {
+          "airline_name": "copa airlines",
+          "airline_iata": "cm",
+          "airline_icao": "cmp",
+          "flight_number": "291",
+          "flight_iata": "cm291",
+          "flight_icao": "cmp291"
+        }
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "active",
+      "departure": {
+        "airport": "Tocumen International",
+        "timezone": "America/Panama",
+        "iata": "PTY",
+        "icao": "MPTO",
+        "terminal": "2",
+        "gate": "208",
+        "delay": 0,
+        "scheduled": "2026-12-11T21:20:00+00:00",
+        "estimated": "2026-12-11T21:20:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-12-11T21:20:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": "4",
+        "baggage": null,
+        "scheduled": "2026-12-12T05:29:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Turkish Airlines",
+        "iata": "TK",
+        "icao": "THY"
+      },
+      "flight": {
+        "number": "9650",
+        "iata": "TK9650",
+        "icao": "THY9650",
+        "codeshared": {
+          "airline_name": "copa airlines",
+          "airline_iata": "cm",
+          "airline_icao": "cmp",
+          "flight_number": "291",
+          "flight_iata": "cm291",
+          "flight_icao": "cmp291"
+        }
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "active",
+      "departure": {
+        "airport": "Tocumen International",
+        "timezone": "America/Panama",
+        "iata": "PTY",
+        "icao": "MPTO",
+        "terminal": "2",
+        "gate": "208",
+        "delay": 0,
+        "scheduled": "2026-12-11T21:20:00+00:00",
+        "estimated": "2026-12-11T21:20:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-12-11T21:20:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": "4",
+        "baggage": null,
+        "scheduled": "2026-12-12T05:29:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "KLM",
+        "iata": "KL",
+        "icao": "KLM"
+      },
+      "flight": {
+        "number": "3040",
+        "iata": "KL3040",
+        "icao": "KLM3040",
+        "codeshared": {
+          "airline_name": "copa airlines",
+          "airline_iata": "cm",
+          "airline_icao": "cmp",
+          "flight_number": "291",
+          "flight_iata": "cm291",
+          "flight_icao": "cmp291"
+        }
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "active",
+      "departure": {
+        "airport": "Tocumen International",
+        "timezone": "America/Panama",
+        "iata": "PTY",
+        "icao": "MPTO",
+        "terminal": "2",
+        "gate": "208",
+        "delay": 0,
+        "scheduled": "2026-12-11T21:20:00+00:00",
+        "estimated": "2026-12-11T21:20:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-12-11T21:20:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": "4",
+        "baggage": null,
+        "scheduled": "2026-12-12T05:29:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Air France",
+        "iata": "AF",
+        "icao": "AFR"
+      },
+      "flight": {
+        "number": "5364",
+        "iata": "AF5364",
+        "icao": "AFR5364",
+        "codeshared": {
+          "airline_name": "copa airlines",
+          "airline_iata": "cm",
+          "airline_icao": "cmp",
+          "flight_number": "291",
+          "flight_iata": "cm291",
+          "flight_icao": "cmp291"
+        }
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "active",
+      "departure": {
+        "airport": "Jorge Chavez International",
+        "timezone": "America/Lima",
+        "iata": "LIM",
+        "icao": "SPJC",
+        "terminal": null,
+        "gate": "C3",
+        "delay": 23,
+        "scheduled": "2026-12-11T21:15:00+00:00",
+        "estimated": "2026-12-11T21:15:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-12-11T21:38:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-12-12T03:00:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "LATAM Airlines",
+        "iata": "LA",
+        "icao": "LAN"
+      },
+      "flight": {
+        "number": "2942",
+        "iata": "LA2942",
+        "icao": "LAN2942",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "E8020B"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "active",
+      "departure": {
+        "airport": "Jorge Chavez International",
+        "timezone": "America/Lima",
+        "iata": "LIM",
+        "icao": "SPJC",
+        "terminal": null,
+        "gate": "C3",
+        "delay": 23,
+        "scheduled": "2026-12-11T21:15:00+00:00",
+        "estimated": "2026-12-11T21:15:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-12-11T21:38:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-12-12T03:00:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Aeromexico",
+        "iata": "AM",
+        "icao": "AMX"
+      },
+      "flight": {
+        "number": "8922",
+        "iata": "AM8922",
+        "icao": "AMX8922",
+        "codeshared": {
+          "airline_name": "latam airlines",
+          "airline_iata": "la",
+          "airline_icao": "lan",
+          "flight_number": "2942",
+          "flight_iata": "la2942",
+          "flight_icao": "lan2942"
+        }
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "E8020B"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "active",
+      "departure": {
+        "airport": "Aeroporto Internacional Guarulhos",
+        "timezone": "America/Sao_Paulo",
+        "iata": "GRU",
+        "icao": "SBGR",
+        "terminal": "3",
+        "gate": null,
+        "delay": 22,
+        "scheduled": "2026-12-11T23:15:00+00:00",
+        "estimated": "2026-12-11T23:15:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-12-11T23:37:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-12-12T01:25:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "LATAM Airlines",
+        "iata": "LA",
+        "icao": "LAN"
+      },
+      "flight": {
+        "number": "1302",
+        "iata": "LA1302",
+        "icao": "LAN1302",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "E47FFE"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "active",
+      "departure": {
+        "airport": "Carrasco International",
+        "timezone": "America/Montevideo",
+        "iata": "MVD",
+        "icao": "SUMU",
+        "terminal": "1",
+        "gate": "7",
+        "delay": 5,
+        "scheduled": "2026-12-11T15:20:00+00:00",
+        "estimated": "2026-12-11T15:20:00+00:00",
+        "actual": "2026-12-11T15:25:00+00:00",
+        "estimated_runway": "2026-12-11T15:25:00+00:00",
+        "actual_runway": "2026-12-11T15:25:00+00:00"
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-12-11T16:55:00+00:00",
+        "delay": 6,
+        "estimated": "2026-12-11T17:03:00+00:00",
+        "actual": "2026-12-11T17:01:00+00:00",
+        "estimated_runway": "2026-12-11T17:03:00+00:00",
+        "actual_runway": "2026-12-11T17:01:00+00:00"
+      },
+      "airline": {
+        "name": "LATAM Airlines",
+        "iata": "PZ",
+        "icao": "LAP"
+      },
+      "flight": {
+        "number": "1323",
+        "iata": "PZ1323",
+        "icao": "LAP1323",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": "PR-MBF",
+        "iata": "A320",
+        "icao": "A320",
+        "icao24": "E47FFE"
+      },
+      "live": {
+        "updated": "2026-12-11T20:08:11+00:00",
+        "latitude": -25.2431,
+        "longitude": -57.5146,
+        "altitude": 0,
+        "direction": 16,
+        "speed_horizontal": 0,
+        "speed_vertical": 0,
+        "is_ground": true
+      }
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "active",
+      "departure": {
+        "airport": "Aeroparque Jorge Newbery",
+        "timezone": "America/Argentina/Buenos_Aires",
+        "iata": "AEP",
+        "icao": "SABE",
+        "terminal": "AA",
+        "gate": "19",
+        "delay": 19,
+        "scheduled": "2026-12-11T18:20:00+00:00",
+        "estimated": "2026-12-11T18:20:00+00:00",
+        "actual": "2026-12-11T18:39:00+00:00",
+        "estimated_runway": "2026-12-11T18:39:00+00:00",
+        "actual_runway": "2026-12-11T18:39:00+00:00"
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": "T1",
+        "gate": "5",
+        "baggage": null,
+        "scheduled": "2026-12-11T20:15:00+00:00",
+        "delay": 0,
+        "estimated": "2026-12-11T20:12:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-12-11T20:12:00+00:00",
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "LATAM Airlines",
+        "iata": "LA",
+        "icao": "LAN"
+      },
+      "flight": {
+        "number": "5972",
+        "iata": "LA5972",
+        "icao": "LAN5972",
+        "codeshared": {
+          "airline_name": "aerolineas argentinas",
+          "airline_iata": "ar",
+          "airline_icao": "arg",
+          "flight_number": "1346",
+          "flight_iata": "ar1346",
+          "flight_icao": "arg1346"
+        }
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "E0311A"
+      },
+      "live": {
+        "updated": "2026-12-11T23:15:53+00:00",
+        "latitude": -25.4432,
+        "longitude": -57.5685,
+        "altitude": 967.74,
+        "direction": 13,
+        "speed_horizontal": 277.8,
+        "speed_vertical": 0,
+        "is_ground": false
+      }
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "active",
+      "departure": {
+        "airport": "Aeroparque Jorge Newbery",
+        "timezone": "America/Argentina/Buenos_Aires",
+        "iata": "AEP",
+        "icao": "SABE",
+        "terminal": "AA",
+        "gate": "19",
+        "delay": 19,
+        "scheduled": "2026-12-11T18:20:00+00:00",
+        "estimated": "2026-12-11T18:20:00+00:00",
+        "actual": "2026-12-11T18:39:00+00:00",
+        "estimated_runway": "2026-12-11T18:39:00+00:00",
+        "actual_runway": "2026-12-11T18:39:00+00:00"
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": "T1",
+        "gate": "5",
+        "baggage": null,
+        "scheduled": "2026-12-11T20:15:00+00:00",
+        "delay": 0,
+        "estimated": "2026-12-11T20:12:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-12-11T20:12:00+00:00",
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "KLM",
+        "iata": "KL",
+        "icao": "KLM"
+      },
+      "flight": {
+        "number": "9212",
+        "iata": "KL9212",
+        "icao": "KLM9212",
+        "codeshared": {
+          "airline_name": "aerolineas argentinas",
+          "airline_iata": "ar",
+          "airline_icao": "arg",
+          "flight_number": "1346",
+          "flight_iata": "ar1346",
+          "flight_icao": "arg1346"
+        }
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "E0311A"
+      },
+      "live": {
+        "updated": "2026-12-11T23:15:53+00:00",
+        "latitude": -25.4432,
+        "longitude": -57.5685,
+        "altitude": 967.74,
+        "direction": 13,
+        "speed_horizontal": 277.8,
+        "speed_vertical": 0,
+        "is_ground": false
+      }
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "active",
+      "departure": {
+        "airport": "Aeroparque Jorge Newbery",
+        "timezone": "America/Argentina/Buenos_Aires",
+        "iata": "AEP",
+        "icao": "SABE",
+        "terminal": "AA",
+        "gate": "19",
+        "delay": 19,
+        "scheduled": "2026-12-11T18:20:00+00:00",
+        "estimated": "2026-12-11T18:20:00+00:00",
+        "actual": "2026-12-11T18:39:00+00:00",
+        "estimated_runway": "2026-12-11T18:39:00+00:00",
+        "actual_runway": "2026-12-11T18:39:00+00:00"
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": "T1",
+        "gate": "5",
+        "baggage": null,
+        "scheduled": "2026-12-11T20:15:00+00:00",
+        "delay": 0,
+        "estimated": "2026-12-11T20:12:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-12-11T20:12:00+00:00",
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Alitalia",
+        "iata": "AZ",
+        "icao": "AZA"
+      },
+      "flight": {
+        "number": "5344",
+        "iata": "AZ5344",
+        "icao": "AZA5344",
+        "codeshared": {
+          "airline_name": "aerolineas argentinas",
+          "airline_iata": "ar",
+          "airline_icao": "arg",
+          "flight_number": "1346",
+          "flight_iata": "ar1346",
+          "flight_icao": "arg1346"
+        }
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "E0311A"
+      },
+      "live": {
+        "updated": "2026-12-11T23:15:53+00:00",
+        "latitude": -25.4432,
+        "longitude": -57.5685,
+        "altitude": 967.74,
+        "direction": 13,
+        "speed_horizontal": 277.8,
+        "speed_vertical": 0,
+        "is_ground": false
+      }
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "active",
+      "departure": {
+        "airport": "Aeroparque Jorge Newbery",
+        "timezone": "America/Argentina/Buenos_Aires",
+        "iata": "AEP",
+        "icao": "SABE",
+        "terminal": "AA",
+        "gate": "19",
+        "delay": 19,
+        "scheduled": "2026-12-11T18:20:00+00:00",
+        "estimated": "2026-12-11T18:20:00+00:00",
+        "actual": "2026-12-11T18:39:00+00:00",
+        "estimated_runway": "2026-12-11T18:39:00+00:00",
+        "actual_runway": "2026-12-11T18:39:00+00:00"
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": "T1",
+        "gate": "5",
+        "baggage": null,
+        "scheduled": "2026-12-11T20:15:00+00:00",
+        "delay": 0,
+        "estimated": "2026-12-11T20:12:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-12-11T20:12:00+00:00",
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Aeromexico",
+        "iata": "AM",
+        "icao": "AMX"
+      },
+      "flight": {
+        "number": "7548",
+        "iata": "AM7548",
+        "icao": "AMX7548",
+        "codeshared": {
+          "airline_name": "aerolineas argentinas",
+          "airline_iata": "ar",
+          "airline_icao": "arg",
+          "flight_number": "1346",
+          "flight_iata": "ar1346",
+          "flight_icao": "arg1346"
+        }
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "E0311A"
+      },
+      "live": {
+        "updated": "2026-12-11T23:15:53+00:00",
+        "latitude": -25.4432,
+        "longitude": -57.5685,
+        "altitude": 967.74,
+        "direction": 13,
+        "speed_horizontal": 277.8,
+        "speed_vertical": 0,
+        "is_ground": false
+      }
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "landed",
+      "departure": {
+        "airport": "Aeroparque Jorge Newbery",
+        "timezone": "America/Argentina/Buenos_Aires",
+        "iata": "AEP",
+        "icao": "SABE",
+        "terminal": "AA",
+        "gate": "19",
+        "delay": 4,
+        "scheduled": "2026-12-11T13:22:00+00:00",
+        "estimated": "2026-12-11T13:22:00+00:00",
+        "actual": "2026-12-11T13:26:00+00:00",
+        "estimated_runway": "2026-12-11T13:26:00+00:00",
+        "actual_runway": "2026-12-11T13:26:00+00:00"
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-12-11T15:13:00+00:00",
+        "delay": 0,
+        "estimated": "2026-12-11T15:01:00+00:00",
+        "actual": "2026-12-11T15:00:00+00:00",
+        "estimated_runway": "2026-12-11T15:00:00+00:00",
+        "actual_runway": "2026-12-11T15:00:00+00:00"
+      },
+      "airline": {
+        "name": "JetSMART",
+        "iata": "WJ",
+        "icao": "JES"
+      },
+      "flight": {
+        "number": "3790",
+        "iata": "WJ3790",
+        "icao": "JES3790",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": "CC-DIY",
+        "iata": "A21N",
+        "icao": "A21N",
+        "icao24": "E80632"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "active",
+      "departure": {
+        "airport": "Barajas",
+        "timezone": "Europe/Madrid",
+        "iata": "MAD",
+        "icao": "LEMD",
+        "terminal": "1",
+        "gate": "B19",
+        "delay": 46,
+        "scheduled": "2026-12-11T23:45:00+00:00",
+        "estimated": "2026-12-11T23:45:00+00:00",
+        "actual": "2026-12-12T00:31:00+00:00",
+        "estimated_runway": "2026-12-12T00:31:00+00:00",
+        "actual_runway": "2026-12-12T00:31:00+00:00"
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-12-12T07:30:00+00:00",
+        "delay": 0,
+        "estimated": "2026-12-12T07:30:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-12-12T07:30:00+00:00",
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Air Europa",
+        "iata": "UX",
+        "icao": "AEA"
+      },
+      "flight": {
+        "number": "23",
+        "iata": "UX23",
+        "icao": "AEA23",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": "EC-NCY",
+        "iata": "B789",
+        "icao": "B789",
+        "icao24": "346291"
+      },
+      "live": {
+        "updated": "2026-12-12T01:42:54+00:00",
+        "latitude": 33.0248,
+        "longitude": -21.3339,
+        "altitude": 10363.2,
+        "direction": 222,
+        "speed_horizontal": 900.072,
+        "speed_vertical": 0,
+        "is_ground": false
+      }
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "active",
+      "departure": {
+        "airport": "Aeroparque Jorge Newbery",
+        "timezone": "America/Argentina/Buenos_Aires",
+        "iata": "AEP",
+        "icao": "SABE",
+        "terminal": "AA",
+        "gate": "19",
+        "delay": 19,
+        "scheduled": "2026-12-11T18:20:00+00:00",
+        "estimated": "2026-12-11T18:20:00+00:00",
+        "actual": "2026-12-11T18:39:00+00:00",
+        "estimated_runway": "2026-12-11T18:39:00+00:00",
+        "actual_runway": "2026-12-11T18:39:00+00:00"
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": "T1",
+        "gate": "5",
+        "baggage": null,
+        "scheduled": "2026-12-11T20:15:00+00:00",
+        "delay": 0,
+        "estimated": "2026-12-11T20:12:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-12-11T20:12:00+00:00",
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Aerolineas Argentinas",
+        "iata": "AR",
+        "icao": "ARG"
+      },
+      "flight": {
+        "number": "1346",
+        "iata": "AR1346",
+        "icao": "ARG1346",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": "LV-CDZ",
+        "iata": "E190",
+        "icao": "E190",
+        "icao24": "E0311A"
+      },
+      "live": {
+        "updated": "2026-12-11T23:15:53+00:00",
+        "latitude": -25.4432,
+        "longitude": -57.5685,
+        "altitude": 967.74,
+        "direction": 13,
+        "speed_horizontal": 277.8,
+        "speed_vertical": 0,
+        "is_ground": false
+      }
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "active",
+      "departure": {
+        "airport": "Galeao Antonio Carlos Jobim",
+        "timezone": "America/Sao_Paulo",
+        "iata": "GIG",
+        "icao": "SBGL",
+        "terminal": "2",
+        "gate": "C46",
+        "delay": 213,
+        "scheduled": "2026-12-11T19:05:00+00:00",
+        "estimated": "2026-12-11T19:05:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-12-11T22:38:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-12-11T21:42:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "JetSMART",
+        "iata": "JA",
+        "icao": "JAT"
+      },
+      "flight": {
+        "number": "3797",
+        "iata": "JA3797",
+        "icao": "JAT3797",
+        "codeshared": null
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "active",
+      "departure": {
+        "airport": "Tocumen International",
+        "timezone": "America/Panama",
+        "iata": "PTY",
+        "icao": "MPTO",
+        "terminal": "2",
+        "gate": "201",
+        "delay": 234,
+        "scheduled": "2026-12-11T15:55:00+00:00",
+        "estimated": "2026-12-11T15:55:00+00:00",
+        "actual": "2026-12-11T19:49:00+00:00",
+        "estimated_runway": "2026-12-11T17:30:00+00:00",
+        "actual_runway": "2026-12-11T19:49:00+00:00"
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": "4",
+        "baggage": null,
+        "scheduled": "2026-12-12T00:02:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Copa Airlines",
+        "iata": "CM",
+        "icao": "CMP"
+      },
+      "flight": {
+        "number": "207",
+        "iata": "CM207",
+        "icao": "CMP207",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": "HP-1832CMP",
+        "iata": "B738",
+        "icao": "B738",
+        "icao24": "0C2093"
+      },
+      "live": {
+        "updated": "2026-12-12T01:43:15+00:00",
+        "latitude": 3.7658,
+        "longitude": -76.5531,
+        "altitude": 10058.4,
+        "direction": 148,
+        "speed_horizontal": 846.364,
+        "speed_vertical": 0,
+        "is_ground": false
+      }
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "active",
+      "departure": {
+        "airport": "Tocumen International",
+        "timezone": "America/Panama",
+        "iata": "PTY",
+        "icao": "MPTO",
+        "terminal": "2",
+        "gate": "201",
+        "delay": 234,
+        "scheduled": "2026-12-11T15:55:00+00:00",
+        "estimated": "2026-12-11T15:55:00+00:00",
+        "actual": "2026-12-11T19:49:00+00:00",
+        "estimated_runway": "2026-12-11T17:30:00+00:00",
+        "actual_runway": "2026-12-11T19:49:00+00:00"
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": "4",
+        "baggage": null,
+        "scheduled": "2026-12-12T00:02:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "United Airlines",
+        "iata": "UA",
+        "icao": "UAL"
+      },
+      "flight": {
+        "number": "7113",
+        "iata": "UA7113",
+        "icao": "UAL7113",
+        "codeshared": {
+          "airline_name": "copa airlines",
+          "airline_iata": "cm",
+          "airline_icao": "cmp",
+          "flight_number": "207",
+          "flight_iata": "cm207",
+          "flight_icao": "cmp207"
+        }
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "0C2093"
+      },
+      "live": {
+        "updated": "2026-12-12T01:43:15+00:00",
+        "latitude": 3.7658,
+        "longitude": -76.5531,
+        "altitude": 10058.4,
+        "direction": 148,
+        "speed_horizontal": 846.364,
+        "speed_vertical": 0,
+        "is_ground": false
+      }
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "landed",
+      "departure": {
+        "airport": "Carrasco International",
+        "timezone": "America/Montevideo",
+        "iata": "MVD",
+        "icao": "SUMU",
+        "terminal": "1",
+        "gate": "7",
+        "delay": 14,
+        "scheduled": "2026-12-11T15:20:00+00:00",
+        "estimated": "2026-12-11T15:20:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-12-11T15:34:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-12-11T16:55:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "LATAM Airlines",
+        "iata": "LA",
+        "icao": "LAN"
+      },
+      "flight": {
+        "number": "1323",
+        "iata": "LA1323",
+        "icao": "LAN1323",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": "PR-MBF",
+        "iata": "A320",
+        "icao": "A320",
+        "icao24": "E47FFE"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "active",
+      "departure": {
+        "airport": "Aeroporto Internacional Guarulhos",
+        "timezone": "America/Sao_Paulo",
+        "iata": "GRU",
+        "icao": "SBGR",
+        "terminal": "3",
+        "gate": "311",
+        "delay": 31,
+        "scheduled": "2026-12-11T08:25:00+00:00",
+        "estimated": "2026-12-11T08:25:00+00:00",
+        "actual": "2026-12-11T08:56:00+00:00",
+        "estimated_runway": "2026-12-11T08:56:00+00:00",
+        "actual_runway": "2026-12-11T08:56:00+00:00"
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-12-11T10:35:00+00:00",
+        "delay": 7,
+        "estimated": "2026-12-11T10:42:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-12-11T10:42:00+00:00",
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "LATAM Airlines",
+        "iata": "PZ",
+        "icao": "LAP"
+      },
+      "flight": {
+        "number": "1300",
+        "iata": "PZ1300",
+        "icao": "LAP1300",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": "PR-MBF",
+        "iata": "A320",
+        "icao": "A320",
+        "icao24": "E47FFE"
+      },
+      "live": {
+        "updated": "2026-12-11T13:53:00+00:00",
+        "latitude": -25.2431,
+        "longitude": -57.5151,
+        "altitude": 0,
+        "direction": 16,
+        "speed_horizontal": 0,
+        "speed_vertical": 0,
+        "is_ground": true
+      }
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "active",
+      "departure": {
+        "airport": "Arturo Merino Benitez",
+        "timezone": "America/Santiago",
+        "iata": "SCL",
+        "icao": "SCEL",
+        "terminal": "2",
+        "gate": "D4",
+        "delay": 17,
+        "scheduled": "2026-12-11T14:50:00+00:00",
+        "estimated": "2026-12-11T14:50:00+00:00",
+        "actual": "2026-12-11T15:07:00+00:00",
+        "estimated_runway": "2026-12-11T15:07:00+00:00",
+        "actual_runway": "2026-12-11T15:07:00+00:00"
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-12-11T17:28:00+00:00",
+        "delay": 0,
+        "estimated": "2026-12-11T17:21:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-12-11T17:21:00+00:00",
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "LATAM Airlines",
+        "iata": "LA",
+        "icao": "LAN"
+      },
+      "flight": {
+        "number": "450",
+        "iata": "LA450",
+        "icao": "LAN450",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": "CC-BAL",
+        "iata": "A320",
+        "icao": "A320",
+        "icao24": "E8041E"
+      },
+      "live": {
+        "updated": "2026-12-11T20:24:42+00:00",
+        "latitude": -25.243,
+        "longitude": -57.5149,
+        "altitude": 0,
+        "direction": 101,
+        "speed_horizontal": 0,
+        "speed_vertical": 0,
+        "is_ground": true
+      }
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "landed",
+      "departure": {
+        "airport": "Aeroparque Jorge Newbery",
+        "timezone": "America/Argentina/Buenos_Aires",
+        "iata": "AEP",
+        "icao": "SABE",
+        "terminal": "AA",
+        "gate": "19",
+        "delay": 0,
+        "scheduled": "2026-12-11T13:22:00+00:00",
+        "estimated": "2026-12-11T13:22:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-12-11T13:22:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-12-11T15:13:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "JetSMART",
+        "iata": "JA",
+        "icao": "JAT"
+      },
+      "flight": {
+        "number": "3790",
+        "iata": "JA3790",
+        "icao": "JAT3790",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": "CC-DIY",
+        "iata": "A21N",
+        "icao": "A21N",
+        "icao24": "E80632"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "landed",
+      "departure": {
+        "airport": "Aeroparque Jorge Newbery",
+        "timezone": "America/Argentina/Buenos_Aires",
+        "iata": "AEP",
+        "icao": "SABE",
+        "terminal": "AA",
+        "gate": "15",
+        "delay": 5,
+        "scheduled": "2026-12-11T06:00:00+00:00",
+        "estimated": "2026-12-11T06:00:00+00:00",
+        "actual": "2026-12-11T06:05:00+00:00",
+        "estimated_runway": "2026-12-11T06:05:00+00:00",
+        "actual_runway": "2026-12-11T06:05:00+00:00"
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-12-11T07:51:00+00:00",
+        "delay": 2,
+        "estimated": "2026-12-11T07:45:00+00:00",
+        "actual": "2026-12-11T07:53:00+00:00",
+        "estimated_runway": "2026-12-11T07:53:00+00:00",
+        "actual_runway": "2026-12-11T07:53:00+00:00"
+      },
+      "airline": {
+        "name": "JetSMART",
+        "iata": "WJ",
+        "icao": "JES"
+      },
+      "flight": {
+        "number": "3796",
+        "iata": "WJ3796",
+        "icao": "JES3796",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": "LV-KFX",
+        "iata": "A320",
+        "icao": "A320",
+        "icao24": "E0B198"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "landed",
+      "departure": {
+        "airport": "Aeroporto Internacional Guarulhos",
+        "timezone": "America/Sao_Paulo",
+        "iata": "GRU",
+        "icao": "SBGR",
+        "terminal": "3",
+        "gate": "309",
+        "delay": 41,
+        "scheduled": "2026-12-11T10:15:00+00:00",
+        "estimated": "2026-12-11T10:15:00+00:00",
+        "actual": "2026-12-11T10:56:00+00:00",
+        "estimated_runway": "2026-12-11T10:56:00+00:00",
+        "actual_runway": "2026-12-11T10:56:00+00:00"
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-12-11T12:30:00+00:00",
+        "delay": 15,
+        "estimated": "2026-12-11T12:41:00+00:00",
+        "actual": "2026-12-11T12:45:00+00:00",
+        "estimated_runway": "2026-12-11T12:45:00+00:00",
+        "actual_runway": "2026-12-11T12:45:00+00:00"
+      },
+      "airline": {
+        "name": "Turkish Airlines",
+        "iata": "TK",
+        "icao": "THY"
+      },
+      "flight": {
+        "number": "9235",
+        "iata": "TK9235",
+        "icao": "THY9235",
+        "codeshared": {
+          "airline_name": "gol",
+          "airline_iata": "g3",
+          "airline_icao": "glo",
+          "flight_number": "7480",
+          "flight_iata": "g37480",
+          "flight_icao": "glo7480"
+        }
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "E48120"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "landed",
+      "departure": {
+        "airport": "Aeroporto Internacional Guarulhos",
+        "timezone": "America/Sao_Paulo",
+        "iata": "GRU",
+        "icao": "SBGR",
+        "terminal": "3",
+        "gate": "309",
+        "delay": 41,
+        "scheduled": "2026-12-11T10:15:00+00:00",
+        "estimated": "2026-12-11T10:15:00+00:00",
+        "actual": "2026-12-11T10:56:00+00:00",
+        "estimated_runway": "2026-12-11T10:56:00+00:00",
+        "actual_runway": "2026-12-11T10:56:00+00:00"
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-12-11T12:30:00+00:00",
+        "delay": 15,
+        "estimated": "2026-12-11T12:41:00+00:00",
+        "actual": "2026-12-11T12:45:00+00:00",
+        "estimated_runway": "2026-12-11T12:45:00+00:00",
+        "actual_runway": "2026-12-11T12:45:00+00:00"
+      },
+      "airline": {
+        "name": "KLM",
+        "iata": "KL",
+        "icao": "KLM"
+      },
+      "flight": {
+        "number": "9386",
+        "iata": "KL9386",
+        "icao": "KLM9386",
+        "codeshared": {
+          "airline_name": "gol",
+          "airline_iata": "g3",
+          "airline_icao": "glo",
+          "flight_number": "7480",
+          "flight_iata": "g37480",
+          "flight_icao": "glo7480"
+        }
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "E48120"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "landed",
+      "departure": {
+        "airport": "Aeroporto Internacional Guarulhos",
+        "timezone": "America/Sao_Paulo",
+        "iata": "GRU",
+        "icao": "SBGR",
+        "terminal": "3",
+        "gate": "309",
+        "delay": 41,
+        "scheduled": "2026-12-11T10:15:00+00:00",
+        "estimated": "2026-12-11T10:15:00+00:00",
+        "actual": "2026-12-11T10:56:00+00:00",
+        "estimated_runway": "2026-12-11T10:56:00+00:00",
+        "actual_runway": "2026-12-11T10:56:00+00:00"
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-12-11T12:30:00+00:00",
+        "delay": 15,
+        "estimated": "2026-12-11T12:41:00+00:00",
+        "actual": "2026-12-11T12:45:00+00:00",
+        "estimated_runway": "2026-12-11T12:45:00+00:00",
+        "actual_runway": "2026-12-11T12:45:00+00:00"
+      },
+      "airline": {
+        "name": "Emirates",
+        "iata": "EK",
+        "icao": "UAE"
+      },
+      "flight": {
+        "number": "3731",
+        "iata": "EK3731",
+        "icao": "UAE3731",
+        "codeshared": {
+          "airline_name": "gol",
+          "airline_iata": "g3",
+          "airline_icao": "glo",
+          "flight_number": "7480",
+          "flight_iata": "g37480",
+          "flight_icao": "glo7480"
+        }
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "E48120"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "landed",
+      "departure": {
+        "airport": "Aeroporto Internacional Guarulhos",
+        "timezone": "America/Sao_Paulo",
+        "iata": "GRU",
+        "icao": "SBGR",
+        "terminal": "3",
+        "gate": "309",
+        "delay": 41,
+        "scheduled": "2026-12-11T10:15:00+00:00",
+        "estimated": "2026-12-11T10:15:00+00:00",
+        "actual": "2026-12-11T10:56:00+00:00",
+        "estimated_runway": "2026-12-11T10:56:00+00:00",
+        "actual_runway": "2026-12-11T10:56:00+00:00"
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-12-11T12:30:00+00:00",
+        "delay": 15,
+        "estimated": "2026-12-11T12:41:00+00:00",
+        "actual": "2026-12-11T12:45:00+00:00",
+        "estimated_runway": "2026-12-11T12:45:00+00:00",
+        "actual_runway": "2026-12-11T12:45:00+00:00"
+      },
+      "airline": {
+        "name": "Copa Airlines",
+        "iata": "CM",
+        "icao": "CMP"
+      },
+      "flight": {
+        "number": "3819",
+        "iata": "CM3819",
+        "icao": "CMP3819",
+        "codeshared": {
+          "airline_name": "gol",
+          "airline_iata": "g3",
+          "airline_icao": "glo",
+          "flight_number": "7480",
+          "flight_iata": "g37480",
+          "flight_icao": "glo7480"
+        }
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "E48120"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "landed",
+      "departure": {
+        "airport": "Aeroporto Internacional Guarulhos",
+        "timezone": "America/Sao_Paulo",
+        "iata": "GRU",
+        "icao": "SBGR",
+        "terminal": "3",
+        "gate": "309",
+        "delay": 41,
+        "scheduled": "2026-12-11T10:15:00+00:00",
+        "estimated": "2026-12-11T10:15:00+00:00",
+        "actual": "2026-12-11T10:56:00+00:00",
+        "estimated_runway": "2026-12-11T10:56:00+00:00",
+        "actual_runway": "2026-12-11T10:56:00+00:00"
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-12-11T12:30:00+00:00",
+        "delay": 15,
+        "estimated": "2026-12-11T12:41:00+00:00",
+        "actual": "2026-12-11T12:45:00+00:00",
+        "estimated_runway": "2026-12-11T12:45:00+00:00",
+        "actual_runway": "2026-12-11T12:45:00+00:00"
+      },
+      "airline": {
+        "name": "avianca",
+        "iata": "AV",
+        "icao": "AVA"
+      },
+      "flight": {
+        "number": "6402",
+        "iata": "AV6402",
+        "icao": "AVA6402",
+        "codeshared": {
+          "airline_name": "gol",
+          "airline_iata": "g3",
+          "airline_icao": "glo",
+          "flight_number": "7480",
+          "flight_iata": "g37480",
+          "flight_icao": "glo7480"
+        }
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "E48120"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "landed",
+      "departure": {
+        "airport": "Aeroporto Internacional Guarulhos",
+        "timezone": "America/Sao_Paulo",
+        "iata": "GRU",
+        "icao": "SBGR",
+        "terminal": "3",
+        "gate": "309",
+        "delay": 41,
+        "scheduled": "2026-12-11T10:15:00+00:00",
+        "estimated": "2026-12-11T10:15:00+00:00",
+        "actual": "2026-12-11T10:56:00+00:00",
+        "estimated_runway": "2026-12-11T10:56:00+00:00",
+        "actual_runway": "2026-12-11T10:56:00+00:00"
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-12-11T12:30:00+00:00",
+        "delay": 15,
+        "estimated": "2026-12-11T12:41:00+00:00",
+        "actual": "2026-12-11T12:45:00+00:00",
+        "estimated_runway": "2026-12-11T12:45:00+00:00",
+        "actual_runway": "2026-12-11T12:45:00+00:00"
+      },
+      "airline": {
+        "name": "Air France",
+        "iata": "AF",
+        "icao": "AFR"
+      },
+      "flight": {
+        "number": "1902",
+        "iata": "AF1902",
+        "icao": "AFR1902",
+        "codeshared": {
+          "airline_name": "gol",
+          "airline_iata": "g3",
+          "airline_icao": "glo",
+          "flight_number": "7480",
+          "flight_iata": "g37480",
+          "flight_icao": "glo7480"
+        }
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "E48120"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "landed",
+      "departure": {
+        "airport": "Aeroporto Internacional Guarulhos",
+        "timezone": "America/Sao_Paulo",
+        "iata": "GRU",
+        "icao": "SBGR",
+        "terminal": "3",
+        "gate": "309",
+        "delay": 41,
+        "scheduled": "2026-12-11T10:15:00+00:00",
+        "estimated": "2026-12-11T10:15:00+00:00",
+        "actual": "2026-12-11T10:56:00+00:00",
+        "estimated_runway": "2026-12-11T10:56:00+00:00",
+        "actual_runway": "2026-12-11T10:56:00+00:00"
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-12-11T12:30:00+00:00",
+        "delay": 15,
+        "estimated": "2026-12-11T12:41:00+00:00",
+        "actual": "2026-12-11T12:45:00+00:00",
+        "estimated_runway": "2026-12-11T12:45:00+00:00",
+        "actual_runway": "2026-12-11T12:45:00+00:00"
+      },
+      "airline": {
+        "name": "American Airlines",
+        "iata": "AA",
+        "icao": "AAL"
+      },
+      "flight": {
+        "number": "7654",
+        "iata": "AA7654",
+        "icao": "AAL7654",
+        "codeshared": {
+          "airline_name": "gol",
+          "airline_iata": "g3",
+          "airline_icao": "glo",
+          "flight_number": "7480",
+          "flight_iata": "g37480",
+          "flight_icao": "glo7480"
+        }
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "E48120"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "landed",
+      "departure": {
+        "airport": "Miami International Airport",
+        "timezone": "America/New_York",
+        "iata": "MIA",
+        "icao": "KMIA",
+        "terminal": null,
+        "gate": null,
+        "delay": 14,
+        "scheduled": "2026-12-11T06:00:00+00:00",
+        "estimated": "2026-12-11T06:00:00+00:00",
+        "actual": "2026-12-11T06:14:00+00:00",
+        "estimated_runway": "2026-12-11T06:14:00+00:00",
+        "actual_runway": "2026-12-11T06:14:00+00:00"
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-12-11T15:27:00+00:00",
+        "delay": 0,
+        "estimated": "2026-12-11T15:26:00+00:00",
+        "actual": "2026-12-11T15:27:00+00:00",
+        "estimated_runway": "2026-12-11T15:27:00+00:00",
+        "actual_runway": "2026-12-11T15:27:00+00:00"
+      },
+      "airline": {
+        "name": "avianca Cargo",
+        "iata": "QT",
+        "icao": "TPA"
+      },
+      "flight": {
+        "number": "4089",
+        "iata": "QT4089",
+        "icao": "TPA4089",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": "N334QT",
+        "iata": "A332",
+        "icao": "A332",
+        "icao24": "A3A61B"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "landed",
+      "departure": {
+        "airport": "Aeroporto Internacional Guarulhos",
+        "timezone": "America/Sao_Paulo",
+        "iata": "GRU",
+        "icao": "SBGR",
+        "terminal": "3",
+        "gate": "309",
+        "delay": 41,
+        "scheduled": "2026-12-11T10:15:00+00:00",
+        "estimated": "2026-12-11T10:15:00+00:00",
+        "actual": "2026-12-11T10:56:00+00:00",
+        "estimated_runway": "2026-12-11T10:56:00+00:00",
+        "actual_runway": "2026-12-11T10:56:00+00:00"
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-12-11T12:30:00+00:00",
+        "delay": 15,
+        "estimated": "2026-12-11T12:41:00+00:00",
+        "actual": "2026-12-11T12:45:00+00:00",
+        "estimated_runway": "2026-12-11T12:45:00+00:00",
+        "actual_runway": "2026-12-11T12:45:00+00:00"
+      },
+      "airline": {
+        "name": "GOL",
+        "iata": "G3",
+        "icao": "GLO"
+      },
+      "flight": {
+        "number": "7480",
+        "iata": "G37480",
+        "icao": "GLO7480",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": "PR-GGE",
+        "iata": "B738",
+        "icao": "B738",
+        "icao24": "E48120"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "landed",
+      "departure": {
+        "airport": "Aeroporto Internacional Guarulhos",
+        "timezone": "America/Sao_Paulo",
+        "iata": "GRU",
+        "icao": "SBGR",
+        "terminal": "3",
+        "gate": "311",
+        "delay": 22,
+        "scheduled": "2026-12-11T08:25:00+00:00",
+        "estimated": "2026-12-11T08:25:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-12-11T08:47:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-12-11T10:35:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "LATAM Airlines",
+        "iata": "LA",
+        "icao": "LAN"
+      },
+      "flight": {
+        "number": "1300",
+        "iata": "LA1300",
+        "icao": "LAN1300",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": "PR-MBF",
+        "iata": "A320",
+        "icao": "A320",
+        "icao24": "E47FFE"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "active",
+      "departure": {
+        "airport": "Aeroporto Internacional Guarulhos",
+        "timezone": "America/Sao_Paulo",
+        "iata": "GRU",
+        "icao": "SBGR",
+        "terminal": "3",
+        "gate": "311",
+        "delay": 31,
+        "scheduled": "2026-12-11T08:25:00+00:00",
+        "estimated": "2026-12-11T08:25:00+00:00",
+        "actual": "2026-12-11T08:56:00+00:00",
+        "estimated_runway": "2026-12-11T08:56:00+00:00",
+        "actual_runway": "2026-12-11T08:56:00+00:00"
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-12-11T10:35:00+00:00",
+        "delay": 7,
+        "estimated": "2026-12-11T10:42:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-12-11T10:42:00+00:00",
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Swiss",
+        "iata": "LX",
+        "icao": "SWR"
+      },
+      "flight": {
+        "number": "9728",
+        "iata": "LX9728",
+        "icao": "SWR9728",
+        "codeshared": {
+          "airline_name": "latam airlines",
+          "airline_iata": "pz",
+          "airline_icao": "lap",
+          "flight_number": "1300",
+          "flight_iata": "pz1300",
+          "flight_icao": "lap1300"
+        }
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "E47FFE"
+      },
+      "live": {
+        "updated": "2026-12-11T13:53:00+00:00",
+        "latitude": -25.2431,
+        "longitude": -57.5151,
+        "altitude": 0,
+        "direction": 16,
+        "speed_horizontal": 0,
+        "speed_vertical": 0,
+        "is_ground": true
+      }
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "active",
+      "departure": {
+        "airport": "Aeroporto Internacional Guarulhos",
+        "timezone": "America/Sao_Paulo",
+        "iata": "GRU",
+        "icao": "SBGR",
+        "terminal": "3",
+        "gate": "311",
+        "delay": 31,
+        "scheduled": "2026-12-11T08:25:00+00:00",
+        "estimated": "2026-12-11T08:25:00+00:00",
+        "actual": "2026-12-11T08:56:00+00:00",
+        "estimated_runway": "2026-12-11T08:56:00+00:00",
+        "actual_runway": "2026-12-11T08:56:00+00:00"
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-12-11T10:35:00+00:00",
+        "delay": 7,
+        "estimated": "2026-12-11T10:42:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-12-11T10:42:00+00:00",
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Lufthansa",
+        "iata": "LH",
+        "icao": "DLH"
+      },
+      "flight": {
+        "number": "4736",
+        "iata": "LH4736",
+        "icao": "DLH4736",
+        "codeshared": {
+          "airline_name": "latam airlines",
+          "airline_iata": "pz",
+          "airline_icao": "lap",
+          "flight_number": "1300",
+          "flight_iata": "pz1300",
+          "flight_icao": "lap1300"
+        }
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "E47FFE"
+      },
+      "live": {
+        "updated": "2026-12-11T13:53:00+00:00",
+        "latitude": -25.2431,
+        "longitude": -57.5151,
+        "altitude": 0,
+        "direction": 16,
+        "speed_horizontal": 0,
+        "speed_vertical": 0,
+        "is_ground": true
+      }
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "landed",
+      "departure": {
+        "airport": "Jorge Chavez International",
+        "timezone": "America/Lima",
+        "iata": "LIM",
+        "icao": "SPJC",
+        "terminal": null,
+        "gate": "C4",
+        "delay": 10,
+        "scheduled": "2026-12-11T00:30:00+00:00",
+        "estimated": "2026-12-11T00:30:00+00:00",
+        "actual": "2026-12-11T00:40:00+00:00",
+        "estimated_runway": "2026-12-11T00:40:00+00:00",
+        "actual_runway": "2026-12-11T00:40:00+00:00"
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-12-11T06:15:00+00:00",
+        "delay": 0,
+        "estimated": "2026-12-11T05:57:00+00:00",
+        "actual": "2026-12-11T05:56:00+00:00",
+        "estimated_runway": "2026-12-11T05:56:00+00:00",
+        "actual_runway": "2026-12-11T05:56:00+00:00"
+      },
+      "airline": {
+        "name": "LATAM Airlines",
+        "iata": "PZ",
+        "icao": "LAP"
+      },
+      "flight": {
+        "number": "1321",
+        "iata": "PZ1321",
+        "icao": "LAP1321",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": "CC-CQK",
+        "iata": "A319",
+        "icao": "A319",
+        "icao24": "E8020B"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "active",
+      "departure": {
+        "airport": "Aeroparque Jorge Newbery",
+        "timezone": "America/Argentina/Buenos_Aires",
+        "iata": "AEP",
+        "icao": "SABE",
+        "terminal": "AA",
+        "gate": "19",
+        "delay": 8,
+        "scheduled": "2026-12-11T06:50:00+00:00",
+        "estimated": "2026-12-11T06:50:00+00:00",
+        "actual": "2026-12-11T06:58:00+00:00",
+        "estimated_runway": "2026-12-11T06:58:00+00:00",
+        "actual_runway": "2026-12-11T06:58:00+00:00"
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-12-11T08:45:00+00:00",
+        "delay": 0,
+        "estimated": "2026-12-11T08:35:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-12-11T08:35:00+00:00",
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Aerolineas Argentinas",
+        "iata": "AR",
+        "icao": "ARG"
+      },
+      "flight": {
+        "number": "1340",
+        "iata": "AR1340",
+        "icao": "ARG1340",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": "LV-FVN",
+        "iata": "B738",
+        "icao": "B738",
+        "icao24": "E0658E"
+      },
+      "live": {
+        "updated": "2026-12-11T11:40:06+00:00",
+        "latitude": -25.2418,
+        "longitude": -57.5152,
+        "altitude": 0,
+        "direction": 118,
+        "speed_horizontal": 0,
+        "speed_vertical": 0,
+        "is_ground": true
+      }
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "active",
+      "departure": {
+        "airport": "Aeroparque Jorge Newbery",
+        "timezone": "America/Argentina/Buenos_Aires",
+        "iata": "AEP",
+        "icao": "SABE",
+        "terminal": "AA",
+        "gate": "19",
+        "delay": 8,
+        "scheduled": "2026-12-11T06:50:00+00:00",
+        "estimated": "2026-12-11T06:50:00+00:00",
+        "actual": "2026-12-11T06:58:00+00:00",
+        "estimated_runway": "2026-12-11T06:58:00+00:00",
+        "actual_runway": "2026-12-11T06:58:00+00:00"
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-12-11T08:45:00+00:00",
+        "delay": 0,
+        "estimated": "2026-12-11T08:35:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-12-11T08:35:00+00:00",
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "LATAM Airlines",
+        "iata": "LA",
+        "icao": "LAN"
+      },
+      "flight": {
+        "number": "5256",
+        "iata": "LA5256",
+        "icao": "LAN5256",
+        "codeshared": {
+          "airline_name": "aerolineas argentinas",
+          "airline_iata": "ar",
+          "airline_icao": "arg",
+          "flight_number": "1340",
+          "flight_iata": "ar1340",
+          "flight_icao": "arg1340"
+        }
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "E0658E"
+      },
+      "live": {
+        "updated": "2026-12-11T11:40:06+00:00",
+        "latitude": -25.2418,
+        "longitude": -57.5152,
+        "altitude": 0,
+        "direction": 118,
+        "speed_horizontal": 0,
+        "speed_vertical": 0,
+        "is_ground": true
+      }
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "active",
+      "departure": {
+        "airport": "Aeroparque Jorge Newbery",
+        "timezone": "America/Argentina/Buenos_Aires",
+        "iata": "AEP",
+        "icao": "SABE",
+        "terminal": "AA",
+        "gate": "19",
+        "delay": 8,
+        "scheduled": "2026-12-11T06:50:00+00:00",
+        "estimated": "2026-12-11T06:50:00+00:00",
+        "actual": "2026-12-11T06:58:00+00:00",
+        "estimated_runway": "2026-12-11T06:58:00+00:00",
+        "actual_runway": "2026-12-11T06:58:00+00:00"
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-12-11T08:45:00+00:00",
+        "delay": 0,
+        "estimated": "2026-12-11T08:35:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-12-11T08:35:00+00:00",
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Alitalia",
+        "iata": "AZ",
+        "icao": "AZA"
+      },
+      "flight": {
+        "number": "5342",
+        "iata": "AZ5342",
+        "icao": "AZA5342",
+        "codeshared": {
+          "airline_name": "aerolineas argentinas",
+          "airline_iata": "ar",
+          "airline_icao": "arg",
+          "flight_number": "1340",
+          "flight_iata": "ar1340",
+          "flight_icao": "arg1340"
+        }
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "E0658E"
+      },
+      "live": {
+        "updated": "2026-12-11T11:40:06+00:00",
+        "latitude": -25.2418,
+        "longitude": -57.5152,
+        "altitude": 0,
+        "direction": 118,
+        "speed_horizontal": 0,
+        "speed_vertical": 0,
+        "is_ground": true
+      }
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "active",
+      "departure": {
+        "airport": "Aeroparque Jorge Newbery",
+        "timezone": "America/Argentina/Buenos_Aires",
+        "iata": "AEP",
+        "icao": "SABE",
+        "terminal": "AA",
+        "gate": "19",
+        "delay": 8,
+        "scheduled": "2026-12-11T06:50:00+00:00",
+        "estimated": "2026-12-11T06:50:00+00:00",
+        "actual": "2026-12-11T06:58:00+00:00",
+        "estimated_runway": "2026-12-11T06:58:00+00:00",
+        "actual_runway": "2026-12-11T06:58:00+00:00"
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-12-11T08:45:00+00:00",
+        "delay": 0,
+        "estimated": "2026-12-11T08:35:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-12-11T08:35:00+00:00",
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Air France",
+        "iata": "AF",
+        "icao": "AFR"
+      },
+      "flight": {
+        "number": "4208",
+        "iata": "AF4208",
+        "icao": "AFR4208",
+        "codeshared": {
+          "airline_name": "aerolineas argentinas",
+          "airline_iata": "ar",
+          "airline_icao": "arg",
+          "flight_number": "1340",
+          "flight_iata": "ar1340",
+          "flight_icao": "arg1340"
+        }
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "E0658E"
+      },
+      "live": {
+        "updated": "2026-12-11T11:40:06+00:00",
+        "latitude": -25.2418,
+        "longitude": -57.5152,
+        "altitude": 0,
+        "direction": 118,
+        "speed_horizontal": 0,
+        "speed_vertical": 0,
+        "is_ground": true
+      }
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "active",
+      "departure": {
+        "airport": "Aeroparque Jorge Newbery",
+        "timezone": "America/Argentina/Buenos_Aires",
+        "iata": "AEP",
+        "icao": "SABE",
+        "terminal": "AA",
+        "gate": "15",
+        "delay": 0,
+        "scheduled": "2026-12-11T06:00:00+00:00",
+        "estimated": "2026-12-11T06:00:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-12-11T06:00:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-12-11T07:51:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "JetSMART",
+        "iata": "JA",
+        "icao": "JAT"
+      },
+      "flight": {
+        "number": "3796",
+        "iata": "JA3796",
+        "icao": "JAT3796",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": "LV-KFX",
+        "iata": "A320",
+        "icao": "A320",
+        "icao24": "E0B198"
+      },
+      "live": {
+        "updated": "2026-12-11T09:36:41+00:00",
+        "latitude": -31.4273,
+        "longitude": -57.952,
+        "altitude": 11277.6,
+        "direction": 10,
+        "speed_horizontal": 742.652,
+        "speed_vertical": 0,
+        "is_ground": false
+      }
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Jorge Chavez International",
+        "timezone": "America/Lima",
+        "iata": "LIM",
+        "icao": "SPJC",
+        "terminal": null,
+        "gate": "C4",
+        "delay": 23,
+        "scheduled": "2026-12-11T00:30:00+00:00",
+        "estimated": "2026-12-11T00:30:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-12-11T00:53:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-12-11T06:15:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "LATAM Airlines",
+        "iata": "LA",
+        "icao": "LAN"
+      },
+      "flight": {
+        "number": "1321",
+        "iata": "LA1321",
+        "icao": "LAN1321",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": "CC-CQK",
+        "iata": "A319",
+        "icao": "A319",
+        "icao24": "E8020B"
+      },
+      "live": {
+        "updated": "2026-12-11T09:05:36+00:00",
+        "latitude": -25.2702,
+        "longitude": -57.5265,
+        "altitude": 243.84,
+        "direction": 12,
+        "speed_horizontal": 259.28,
+        "speed_vertical": 0,
+        "is_ground": false
+      }
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "landed",
+      "departure": {
+        "airport": "Jorge Chavez International",
+        "timezone": "America/Lima",
+        "iata": "LIM",
+        "icao": "SPJC",
+        "terminal": null,
+        "gate": "C4",
+        "delay": 10,
+        "scheduled": "2026-12-11T00:30:00+00:00",
+        "estimated": "2026-12-11T00:30:00+00:00",
+        "actual": "2026-12-11T00:40:00+00:00",
+        "estimated_runway": "2026-12-11T00:40:00+00:00",
+        "actual_runway": "2026-12-11T00:40:00+00:00"
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-12-11T06:15:00+00:00",
+        "delay": 0,
+        "estimated": "2026-12-11T05:57:00+00:00",
+        "actual": "2026-12-11T05:56:00+00:00",
+        "estimated_runway": "2026-12-11T05:56:00+00:00",
+        "actual_runway": "2026-12-11T05:56:00+00:00"
+      },
+      "airline": {
+        "name": "Iberia",
+        "iata": "IB",
+        "icao": "IBE"
+      },
+      "flight": {
+        "number": "6791",
+        "iata": "IB6791",
+        "icao": "IBE6791",
+        "codeshared": {
+          "airline_name": "latam airlines",
+          "airline_iata": "pz",
+          "airline_icao": "lap",
+          "flight_number": "1321",
+          "flight_iata": "pz1321",
+          "flight_icao": "lap1321"
+        }
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "E8020B"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-12-11",
+      "flight_status": "landed",
+      "departure": {
+        "airport": "Jorge Chavez International",
+        "timezone": "America/Lima",
+        "iata": "LIM",
+        "icao": "SPJC",
+        "terminal": null,
+        "gate": "C4",
+        "delay": 10,
+        "scheduled": "2026-12-11T00:30:00+00:00",
+        "estimated": "2026-12-11T00:30:00+00:00",
+        "actual": "2026-12-11T00:40:00+00:00",
+        "estimated_runway": "2026-12-11T00:40:00+00:00",
+        "actual_runway": "2026-12-11T00:40:00+00:00"
+      },
+      "arrival": {
+        "airport": "Silvio Pettirossi",
+        "timezone": "America/Asuncion",
+        "iata": "ASU",
+        "icao": "SGAS",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-12-11T06:15:00+00:00",
+        "delay": 0,
+        "estimated": "2026-12-11T05:57:00+00:00",
+        "actual": "2026-12-11T05:56:00+00:00",
+        "estimated_runway": "2026-12-11T05:56:00+00:00",
+        "actual_runway": "2026-12-11T05:56:00+00:00"
+      },
+      "airline": {
+        "name": "Aeromexico",
+        "iata": "AM",
+        "icao": "AMX"
+      },
+      "flight": {
+        "number": "8924",
+        "iata": "AM8924",
+        "icao": "AMX8924",
+        "codeshared": {
+          "airline_name": "latam airlines",
+          "airline_iata": "pz",
+          "airline_icao": "lap",
+          "flight_number": "1321",
+          "flight_iata": "pz1321",
+          "flight_icao": "lap1321"
+        }
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "E8020B"
+      },
+      "live": null
+    }
+  ]
+}
