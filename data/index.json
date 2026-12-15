@@ -8,8 +8,8 @@
     "country": "Paraguay",
     "timezone": "America/Asuncion"
   },
-  "updated_at": "2026-12-14T00:20:46Z",
-  "latest": "2026-12-13",
+  "updated_at": "2026-12-15T05:57:10Z",
+  "latest": "2026-12-15",
   "days": [
     {
       "date": "2026-11-10",
@@ -340,6 +340,16 @@
       "cancelled": 2,
       "delayed": 7,
       "collected_at": "2026-12-14T00:20:45Z"
+    },
+    {
+      "date": "2026-12-15",
+      "file": "2026-12-15.json",
+      "arrivals": 10,
+      "departures": 5,
+      "total": 15,
+      "cancelled": 0,
+      "delayed": 0,
+      "collected_at": "2026-12-15T05:57:09Z"
     }
   ]
 }
